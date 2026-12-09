@@ -1,40 +1,10 @@
 "use client";
 
 import { FileDownload } from "@/src/components/icons";
-import { Button } from "@/src/components/ui/button";
 import { OnlineStatus } from "@/src/components/ui/online-status";
-import { getOnlineStatus } from "@/src/lib/utils";
-import { useState } from "react";
 
 
 export const TopMenu = () => {
-  const [downloadStatus, setDownloadStatus] = useState("");
-  const [showStatus, setShowStatus] = useState(false);
-  const isOnline = getOnlineStatus();
-
-  const handleClick = async () => {
-    try {
-      const response = await fetch("/download/curriculo-cauaosp");
-      const blob = await response.blob();
-      const url = window.URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = "curriculo-cauaosp.pdf";
-      link.click();
-      window.URL.revokeObjectURL(url);
-      setDownloadStatus("Baixado com sucesso!");
-      setShowStatus(true);
-      setTimeout(() => {
-        setShowStatus(false);
-      }, 5000);
-    } catch {
-      setDownloadStatus("Erro ao baixar arquivo");
-      setShowStatus(true);
-      setTimeout(() => {
-        setShowStatus(false);
-      }, 5000);
-    }
-  };
 
   return (
     <>
@@ -47,24 +17,14 @@ export const TopMenu = () => {
           </span>
         </a>
 
-        <Button
-          onClick={handleClick}
-          className="border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground active:text-accent active:bg-accent/10"
+        <a
+          className="border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground hover:cursor-pointer hover:bg-accent/10 hover:text-accent hover:border-accent"
+          href="/curriculum-vitae/curriculo-cauapaiva.pdf"
+          rel="noopener noreferrer"
         >
-          <FileDownload width={15} height={15} color="CurrentColor" />
-          <span>Currículo</span>
-          {showStatus && (
-            <div
-              className={`absolute -bottom-2 text-xs font-mono font-bold ${
-                downloadStatus.includes("Erro")
-                  ? "text-red-400"
-                  : "text-emerald-400"
-              }`}
-            >
-              {downloadStatus}
-            </div>
-          )}
-        </Button>
+            <FileDownload width={25} height={25} color="#fff" />
+            <div>currículo</div>
+        </a>
       </nav>
 
       {/* Desktop */}
@@ -91,24 +51,14 @@ export const TopMenu = () => {
             <a href="#projetos" className="text-sm text-muted-foreground hover:text-accent transition-colors">
               Projetos
             </a>
-            <Button
-              onClick={handleClick}
+            <a
               className="border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground hover:cursor-pointer hover:bg-accent/10 hover:text-accent hover:border-accent"
+              href="/curriculum-vitae/curriculo-cauapaiva.pdf"
+              rel="noopener noreferrer"
             >
-              <FileDownload width={15} height={15} color="CurrentColor" />
-              <span>Currículo</span>
-              {showStatus && (
-                <div
-                  className={`absolute -bottom-2 text-xs font-mono font-bold ${
-                    downloadStatus.includes("Erro")
-                      ? "text-red-400"
-                      : "text-emerald-400"
-                  }`}
-                >
-                  {downloadStatus}
-                </div>
-              )}
-            </Button>
+                <FileDownload width={25} height={25} color="#fff" />
+                <div>currículo</div>
+            </a>
           </div>
         </div>
       </nav>
