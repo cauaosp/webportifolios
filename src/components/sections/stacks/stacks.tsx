@@ -96,30 +96,31 @@ export function Stacks() {
 }
 
 const KNOWLEDGE = [
-  "LGPD",
-  "Cloud Computing",
-  "Scrum",
-  "Arquitetura AWS",
   "SQL",
-  "Machine Learning",
-  "Kanban",
-  "Testes unitários",
-  "POO",
-  "Web Design",
-  "Levantamento de requisitos",
-  "Conventional Commits",
-  "Linux",
-  "API REST",
-  "FullStack Developer",
+  "APIs REST",
+  "Testes Unitários",
+  "Testes de integração",
   "CI/CD",
-  "DevOps"
+  "Clean Architecture",
+  "POO",
+  "Scrum",
+  "Kanban",
+  "Web scraping",
+  "Linux",
+  "Conventional Commits",
+  "Cloud computing",
+  "fundamentos AWS",
+  "Levantamento de requisitos",
+  "LGPD (em estudo)",
+  "DevOps (em estudo)",
+  "Machine Learning (em estudo)",
 ];
 
 const EXPERIENCE = [
+  "Next.js",
   "Docker",
   "Kubernetes",
   "PostgreSQL",
-  "Next.js",
   "Git",
   "Flask",
   "Bun",
@@ -141,7 +142,7 @@ const EXPERIENCE = [
   "Minikube",
   "React",
   "Github Actions",
-  "SQLAlchemy"
+  "SQLAlchemy",
 ];
 
 const LANGUAGES = [

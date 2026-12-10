@@ -11,10 +11,11 @@ export function Experiences() {
           {JOBS.map((job, i) => (
             <li key={i} className="pl-8 relative group">
               <span
-                className={`absolute -left-1.75 top-1 size-3 rotate-45 ring-4 ring-background transition-colors ${job.isWorking === 1
+                className={`absolute -left-1.75 top-1 size-3 rotate-45 ring-4 ring-background transition-colors ${
+                  job.isWorking === 1
                     ? "bg-accent"
                     : "bg-surface border border-border group-hover:bg-accent/60"
-                  }`}
+                }`}
               />
               <div className="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">
                 {job.company}
@@ -50,7 +51,7 @@ const JOBS = [
     role: "Técnico de T.I.",
     company: "Carmel Hotéis",
     description:
-      "Atuei com suporte e manutenção de computadores, servidores e redes. Automatizei o monitoramento de impressoras com Python e configurei Raspberry Pi para rotinas de música no hotel, trabalhei com sistemas ERP para automação de processos e governança, desenvolvendo experiência prática com infraestrutura e redes.",
+      "Responsável pelo suporte de T.I. da rede de hotéis, com atendimento diário e deslocamento entre unidades. Desenvolvi em Python um bot que monitora as impressoras e alerta quando saem da rede, e configurei servidores Raspberry Pi para automatizar a rotina de música dos hotéis. Também administrei acessos nos sistemas ERP e fiz a manutenção de computadores, servidores e roteadores.",
     tech: ["Python", "Raspberry Pi", "Oracle", "CMFlex"],
   },
   {
@@ -59,8 +60,17 @@ const JOBS = [
     role: "Desenvolvedor Full Stack",
     company: "Fitbank",
     description:
-      "Desenvolvi softwares, integração de APIs e microsserviços. Trabalhei com sistemas PIX, segurança e processamento de dados, experenciei Redis, RabbitMQ e .NET. Participei de pipelines de CI/CD e apliquei boas práticas de engenharia de software em sistemas escaláveis e de alta complexidade.",
-    tech: ["RabbitMQ", "Redis", "C#", "TypeScript", "Next.js", ".NET", "Elasticsearch", "Azure", "MySQL"]
+      "Selecionado para o time de criação de um novo software da empresa após ficar em 1º lugar no ranking interno de cursos. Desenvolvi telas complexas em Next.js e TypeScript, integradas a APIs em C#/.NET (Clean Architecture) e persistência em MySQL, com testes unitários e de integração de ponta a ponta. Atuei em time ágil com CI/CD no Azure DevOps e participei da migração de controllers do .NET Framework para versões mais novas.",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "C#",
+      ".NET",
+      "MySQL",
+      "Azure DevOps",
+      "RabbitMQ",
+      "Redis",
+    ],
   },
   {
     isWorking: 0,
@@ -68,7 +78,7 @@ const JOBS = [
     role: "Diretor de projetos",
     company: "Include Jr",
     description:
-      "Liderei o planejamento e acompanhamento de projetos, organizando entregas e prioridades junto à equipe. Utilizei SCRUM para estruturar o desenvolvimento e participei da criação de soluções digitais, protótipos e páginas web. A experiência fortaleceu minhas habilidades de organização, colaboração e gestão de projetos.",
-    tech: ["SCRUM", "Figma", "WordPress"],
+      "Atuei na diretoria planejando entregas com Scrum e Kanban e participei da negociação com clientes e das estratégias que ajudaram a empresa a subir no ranking do Movimento Empresa Júnior. Também trabalhei na prototipação no Figma e em páginas web.",
+    tech: ["SEO", "Figma", "WordPress"],
   },
 ];
