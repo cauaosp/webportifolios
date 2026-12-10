@@ -5,7 +5,6 @@ import { Hero } from "../components/sections/hero";
 import { Projects } from "../components/sections/projects";
 import { Stacks } from "../components/sections/stacks";
 
-
 export default function HomePage() {
   return (
     <main className="terminal-grid h-screen overflow-auto scroll-smooth scrollbar-thumb-muted-foreground scrollbar-thin">
@@ -17,4 +16,4 @@ export default function HomePage() {
       <Footer />
     </main>
   );
-};
+}

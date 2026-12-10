@@ -9,9 +9,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <title>cauaosp</title>
-        <meta name="description" content="This is my website description." />
-        <link rel="icon" href="/images/code-svgrepo-green.svg" type="image/svg+xml" />
+        <title>
+          Cauã Paiva | Desenvolvedor Full Stack (Next.js, TypeScript, C#/.NET,
+          Python)
+        </title>
+        <meta
+          name="description"
+          content="Desenvolvedor Full Stack de Fortaleza, CE, com experiência em produtos financeiros. Next.js, TypeScript, C#/.NET e Python. Disponível para trabalho remoto."
+        />
+        <link
+          rel="icon"
+          href="/images/code-svgrepo-green.svg"
+          type="image/svg+xml"
+        />
       </head>
       <body>
         <div>

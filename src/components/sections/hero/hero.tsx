@@ -7,13 +7,18 @@ import { AgeCounter } from "./use-age-counter";
 
 export function Hero() {
   return (
-    <section id="top" className="relative py-24 md:py-32 px-6 border-b border-border overflow-hidden">
+    <section
+      id="top"
+      className="relative py-24 md:py-32 px-6 border-b border-border overflow-hidden"
+    >
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-[1fr_320px] gap-12 lg:gap-16 items-start">
           <div className="space-y-8 reveal">
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-surface border border-border rounded-sm font-mono text-[10px] text-accent">
               <span className="opacity-50">STATUS:</span>
-              <span className="uppercase tracking-widest">Disponível para projetos</span>
+              <span className="uppercase tracking-widest">
+                Disponível para projetos
+              </span>
             </div>
 
             <div className="space-y-3">
@@ -26,13 +31,16 @@ export function Hero() {
                 <span className="text-muted">OLIVEIRA</span>
               </h1>
               <div className="flex items-center gap-3 font-mono text-base md:text-lg text-accent pt-2">
-                <span>&gt; Data Engineer</span>
+                <span>&gt; Full Stack Developer</span>
                 <span className="w-2.5 h-5 bg-accent cursor-blink inline-block" />
               </div>
             </div>
 
             <p className="text-base md:text-lg text-muted-foreground max-w-[58ch] leading-relaxed">
-              Desenvolvedor nascido e criado em <span className="text-foreground">Fortaleza — CE</span>. Estudo processos ETL, Machine Learning e Web Scraping para transformar dados brutos em informação útil e criar sistemas integrados eficientes.
+              Desenvolvedor nascido e criado em{" "}
+              <span className="text-foreground">Fortaleza, CE</span>. Construo
+              interfaces e APIs com Next.js, TypeScript, C#/.NET e Python, e
+              estudo dados e Machine Learning para criar sistemas úteis.
             </p>
 
             <div className="flex flex-wrap gap-3">
@@ -85,7 +93,8 @@ export function Hero() {
                   className="w-full h-full object-cover grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 mask-y-from-75%"
                   priority
                   loading="eager"
-                />                <div className="absolute inset-0 bg-linear-to-t from-background via-transparent to-transparent pointer-events-none" />
+                />{" "}
+                <div className="absolute inset-0 bg-linear-to-t from-background via-transparent to-transparent pointer-events-none" />
                 <div className="absolute top-3 left-3 right-3 flex justify-between font-mono text-[10px] text-muted-foreground">
                   <span>M3_C0N_TR4T4.RAW</span>
                   <span className="text-accent">● REC</span>
@@ -93,7 +102,6 @@ export function Hero() {
                 <div className="absolute bottom-3 left-3 right-3 flex justify-between font-mono text-[10px] text-muted-foreground">
                   <span>Pão de açúcar / RJ</span>
                   <span>lat -22.9 lng -43.1</span>
-
                 </div>
               </div>
             </div>
@@ -109,7 +117,7 @@ export function Hero() {
               </div>
               <div className="flex justify-between text-muted-foreground">
                 <span>focus</span>
-                <span className="text-accent">Data Engineering</span>
+                <span className="text-accent">Full Stack</span>
               </div>
               <div className="flex justify-between text-muted-foreground">
                 <span>status</span>
@@ -121,4 +129,4 @@ export function Hero() {
       </div>
     </section>
   );
-};
+}

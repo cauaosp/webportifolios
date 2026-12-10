@@ -12,8 +12,7 @@ export function OnlineStatus({ hero }: { hero?: boolean }) {
           isOnline ? "bg-accent" : "bg-red-400"
         }`}
       />
-      {hero && (isOnline ? "online" : "studying")}
-
+      {hero && (isOnline ? "Working" : "Studying")}
     </span>
   );
 }
