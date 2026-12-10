@@ -1,6 +1,6 @@
 "use client";
 
-import { FileDownload } from "@/src/components/icons";
+import { Curriculum } from "@/src/components/icons";
 import { OnlineStatus } from "@/src/components/ui/online-status";
 
 
@@ -18,11 +18,11 @@ export const TopMenu = () => {
         </a>
 
         <a
-          className="border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground hover:cursor-pointer hover:bg-accent/10 hover:text-accent hover:border-accent"
+          className="flex gap-2 p-2 items-center border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground hover:cursor-pointer hover:bg-accent/10 hover:text-accent hover:border-accent"
           href="/curriculum-vitae/curriculo-cauapaiva.pdf"
           rel="noopener noreferrer"
         >
-            <FileDownload width={25} height={25} color="#fff" />
+            <Curriculum width={18} height={18}/>
             <div>currículo</div>
         </a>
       </nav>
@@ -52,12 +52,12 @@ export const TopMenu = () => {
               Projetos
             </a>
             <a
-              className="border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground hover:cursor-pointer hover:bg-accent/10 hover:text-accent hover:border-accent"
+              className="flex gap-2 p-2 items-center border-b border-border bg-muted-foreground/5 rounded-sm text-muted-foreground hover:cursor-pointer hover:bg-accent/10 hover:text-accent hover:border-accent"
               href="/curriculum-vitae/curriculo-cauapaiva.pdf"
               rel="noopener noreferrer"
             >
-                <FileDownload width={25} height={25} color="#fff" />
-                <div>currículo</div>
+              <Curriculum width={18} height={18}/>
+              <div>currículo</div>
             </a>
           </div>
         </div>
