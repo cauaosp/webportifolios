@@ -68,21 +68,23 @@ export function Projects() {
 
                 <div className="flex gap-3 mt-6 pt-5 border-t border-border">
                   <a
-                    href={p.live}
+                    href={p.site}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-2 ring-1 ring-border bg-accent text-accent-foreground px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-widest hover:text-accent hover:ring-accent hover:bg-transparent transition-colors"
                   >
                     <ExternalLink className="size-3.5" /> Website
                   </a>
-                  <a
-                    href={p.repo}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-2 ring-1 ring-border text-foreground px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-widest hover:ring-accent hover:text-accent transition-colors"
-                  >
-                    <Github className="size-3.5" /> Repositório
-                  </a>
+                  {p.repo && (
+                    <a
+                      href={p.repo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 ring-1 ring-border text-foreground px-4 py-2 rounded-sm font-mono text-xs uppercase tracking-widest hover:ring-accent hover:text-accent transition-colors"
+                    >
+                      <Github className="size-3.5" /> Repositório
+                    </a>
+                  )}
                 </div>
               </div>
             </Card>
@@ -109,7 +111,7 @@ const PROJECTS = [
       "Supabase",
       "Cloudflare Pages",
     ],
-    live: "https://roles-fortal-frontend.cauaosp20.workers.dev/",
+    site: "https://roles-fortal-frontend.cauaosp20.workers.dev/",
     repo: "https://github.com/cauaosp/roles_fortal_infra",
   },
   {
@@ -118,11 +120,11 @@ const PROJECTS = [
       "Consulte clima, temperatura, localização e dados populacionais de qualquer município do Brasil, integrando a API do IBGE e APIs abertas de meteorologia.",
     image: "/images/mandachuva.png",
     tech: ["Express.js", "Vite", "Vitest", "TypeScript", "Render"],
-    live: "https://mandachuva.onrender.com/",
+    site: "https://mandachuva.onrender.com/",
     repo: "https://github.com/cauaosp/mandachuva",
   },
   {
-    title: "Webportfolio",
+    title: "Webportfolio 💻",
     summary:
       "Meu portfólio profissional, feito com Next.js, TypeScript e Tailwind CSS.",
     image: "/images/webportfolio.png",
@@ -134,7 +136,15 @@ const PROJECTS = [
       "shadcn/ui",
       "Vercel",
     ],
-    live: "https://webportifolios.vercel.app/",
+    site: "https://webportifolios.vercel.app/",
     repo: "https://github.com/cauaosp/webportifolios",
+  },
+  {
+    title: "Dragon Sea Adventure 🐉",
+    summary:
+      "Minigame 2D com o Dragão do Mar, símbolo histórico de Fortaleza. Feito em uma oficina de criação de jogos no Cuca Mondubim.",
+    image: "/images/dragon-sea-game.png",
+    tech: ["GDevelop 5", "LibreSprite"],
+    site: "https://gd.games/cauaosp/cacau-vampire-survivor",
   },
 ];
